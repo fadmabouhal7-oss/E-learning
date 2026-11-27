@@ -23,6 +23,7 @@ body {
     width: 40%;
     min-width: 400px;
     text-align: center;
+    min-width: 400px;
 }
 .card h2 {
     color: #6b4ce6;
@@ -40,6 +41,10 @@ label {
     font-weight: 600;
     text-align: left;
 }
+label[for="check"] {
+    font-weight: 400;
+    font-size: 12px;
+}
 input {
     width: 100%;
     padding: 12px;
@@ -47,11 +52,32 @@ input {
     border-radius: 8px;
     outline: none;
     transition: 0.3s;
-    margin-bottom: 6px;
+    margin-bottom: 14px;
     text-align: left;
 }
+.check{
+    text-align: left;
+}
+.check input {
+    width: auto;
+}
+.check label {
+    display: inline-block;
+}
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #dcd3f0;
+    border-radius: 8px;
+    outline: none;
+    margin-bottom: 14px;
+    color: #6e687a;
+}
+option {
+    color: #6e687a;
+}
 input:focus {
-    background-color: #937dec;
+    background-color: #d3c8f1;
 }
 button {
     width: 100%;

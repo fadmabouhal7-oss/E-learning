@@ -1,24 +1,81 @@
 <!DOCTYPE html>
 <html lang="fr">
     <head>
-        <meta charset="UTF-F">
+        <meta charset="UTF-8">
         <title>page d'inscription</title>
         <link rel="stylesheet" href="../CSS/signup.css">
     </head>
     <body>
         <div class="con">
             <div class="card">
-        <h2>Creér un compte</h2>
-        <p>Rejoignez notre platforme et commencez votre apprentissage.</p>
+        <h2>Créer un compte</h2>
+        <p>Rejoignez notre plateforme et commencez votre apprentissage.</p>
         <form>
             <label>Nom complet</label>
-            <input type="text" placeholder="Entrez votre nom complet"/>
+            <input type="text" placeholder="Entrez votre nom complet" required/>
             <label>Adresse e-mail</label>
-            <input type="email" placeholder="exemple@gmail.com"/>
+            <input type="email" placeholder="exemple@gmail.com" required/>
             <label>Mot de passe</label>
             <input type="password" placeholder="choisissez un mot de passe">
             <label>Confirmer le mot de passe</label>
             <input type="password" placeholder="Répétez le mot de passe">
+            <label>Numéro de tel</label>
+            <input type="tel" placeholder="+212 000000000" required/>
+            <label>Region</label>
+            <select>
+                <option>Tanger-Tétouan-Al Hoceima</option>
+                <option>L'Oriental</option>
+                <option>Fès-Meknès</option>
+                <option>Rabat-Salé-Kénitra</option>
+                <option>Béni Mellal-Khénifra</option>
+                <option>Casablanca-Settat</option>
+                <option>Marrakech-Safi</option>
+                <option>Dràa-Tafilalet</option>
+                <option>Souss-Massa</option>
+                <option>Guelmim-Oued Noun</option>
+                <option>Laàyoune-Sakia El Hamra</option>
+                <option>Dakhla-Oued Ed-Dahab</option>
+            </select>
+            <label>Niveau d'études</label>
+            <select>
+                <option>Lycée</option>
+                <option>Bac+2</option>
+                <option>Licence</option>
+                <option>Master</option>
+                <option>Autre</option>
+            </select>
+            <div class="check">
+            <label>Centres d'intérêt</label>
+            <input type="checkbox">
+            <label for="check">Langues</label>
+            <input type="checkbox">
+            <label for="check">HTML</label>
+            <input type="checkbox">
+            <label for="check">CSS</label>
+            <input type="checkbox">
+            <label for="check">Python</label>
+            </div>
+            <div class="check">
+            <label>Type d'abonnement</label>
+            <input type="radio" name="plan"/>
+            <label for="check">Annuel</label>
+            <input type="radio" name="plan"/>
+            <label for="check">Mensuel</label>
+            </div>
+            <label>Mode de paiement</label>
+            <select required>
+                <option>-- Choisissez un mode de paiement --</option>
+                <option>carte bancaire (CMI / Visa / Mastercard)</option>
+                <option>Virement bancaire</option>
+                <option>Paiement en espèces</option>
+                <option>PayPal</option>
+            </select>
+            <label>Code promo</label>
+            <input type="text"/>
+            <div class="check">
+            <input type="checkbox" required/>
+            <label>J'accepte les conditions générales d'utilisation</label>
+            </div>
             <button type="submit">S'inscrire</button>
         </form>
         <div class="link">
