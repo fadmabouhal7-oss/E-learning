@@ -6,10 +6,22 @@
         <link rel="stylesheet" href="../CSS/signup.css">
     </head>
     <body>
-        <div class="con">
-            <div class="card">
-        <h2>Créer un compte</h2>
-        <p>Rejoignez notre plateforme et commencez votre apprentissage.</p>
+        <div class="side">
+            <h2>10 minutes par jour suffisent pour progresser.</h2>
+            <img src="../img/Webinar-amico.svg" class="image"/>
+            <ul>
+                <li>Lecons courte de 10 minutes</li>
+                <li>Prononciation guidée</li>
+                <li>Suivi de votre progresssion</li>
+            </ul>
+        </div>
+        <section>
+        <div class="logo">
+            <img src="../img/linguistics.png"/>
+            <h2>Speak<span>Up</span></h2>
+        </div>
+        <h2 class="title">Créer un compte</h2>
+        <p class="subtitle">Rejoignez notre plateforme et commencez votre apprentissage.</p>
         <form>
             <label>Nom complet</label>
             <input type="text" placeholder="Entrez votre nom complet" required/>
@@ -21,47 +33,31 @@
             <input type="password" placeholder="Répétez le mot de passe">
             <label>Numéro de tel</label>
             <input type="tel" placeholder="+212 000000000" required/>
-            <label>Region</label>
+            <label>Votre niveau d'anglais</label>
             <select>
-                <option>Tanger-Tétouan-Al Hoceima</option>
-                <option>L'Oriental</option>
-                <option>Fès-Meknès</option>
-                <option>Rabat-Salé-Kénitra</option>
-                <option>Béni Mellal-Khénifra</option>
-                <option>Casablanca-Settat</option>
-                <option>Marrakech-Safi</option>
-                <option>Dràa-Tafilalet</option>
-                <option>Souss-Massa</option>
-                <option>Guelmim-Oued Noun</option>
-                <option>Laàyoune-Sakia El Hamra</option>
-                <option>Dakhla-Oued Ed-Dahab</option>
+                <option>Aucun niveau</option>
+                <option>A1 - A2</option>
+                <option>B1 - B2</option>
+                <option>C1 - C2</option>
             </select>
-            <label>Niveau d'études</label>
-            <select>
-                <option>Lycée</option>
-                <option>Bac+2</option>
-                <option>Licence</option>
-                <option>Master</option>
-                <option>Autre</option>
-            </select>
-            <div class="check">
-            <label>Centres d'intérêt</label>
+            <label>Objectifs d'apprentissage</label>
             <input type="checkbox">
-            <label for="check">Langues</label>
+            <label>Expression orale & conversation</label>
             <input type="checkbox">
-            <label for="check">HTML</label>
+            <label>grammaire et rédaction</label>
             <input type="checkbox">
-            <label for="check">CSS</label>
+            <label>Anglais professionnel</label>
             <input type="checkbox">
-            <label for="check">Python</label>
-            </div>
-            <div class="check">
+            <label>Voyage</label>
+            <input type="checkbox">
+            <label>Préparation aux examens (IELTS/TOEFL)</label>
             <label>Type d'abonnement</label>
             <input type="radio" name="plan"/>
-            <label for="check">Annuel</label>
+            <label for="check"><strong>Formule Mensuelle</strong> - 150 MAD / mois (Accès illimité aux cours)</label>
             <input type="radio" name="plan"/>
-            <label for="check">Mensuel</label>
-            </div>
+            <label for="check"><strong>Formule Trimestrielle</strong> - 400 MAD / 3 mois (Economisez 50 MAD)</label>
+            <input type="radio" name="plan"/>
+            <label for="check"><strong>Formule Annuelle</strong> - 1400 MAD / an (Accès complet + Certificat)</label>
             <label>Mode de paiement</label>
             <select required>
                 <option>-- Choisissez un mode de paiement --</option>
@@ -70,18 +66,21 @@
                 <option>Paiement en espèces</option>
                 <option>PayPal</option>
             </select>
+            <label>Nom du titulaire de la carte</label>
+            <input type="text" placeholder="Prénom et nom" required/>
+            <label>Numéro de la cate bancaire</label>
+            <input type="text" placeholder="4532 8534 5261 8910 " required/>
+            <label>Code de sécurité</label>
+            <input type="password" placeholder="123" required/>
             <label>Code promo</label>
-            <input type="text"/>
-            <div class="check">
+            <input type="text" placeholder="Entrez votre code promo"/>
             <input type="checkbox" required/>
             <label>J'accepte les conditions générales d'utilisation</label>
-            </div>
             <button type="submit">S'inscrire</button>
         </form>
         <div class="link">
         <a href="login.html">Vous avez déjà un compte ?</a>
         </div>
-            </div>
-        </div>
+        </section>
     </body>
 </html>
